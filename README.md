@@ -2,6 +2,8 @@
 
 A multi-page recipe website built with plain HTML, CSS and JavaScript.
 
+**Live site:** https://chab0114.github.io/portfolio-recipe-website/
+
 Originally a course project at Algonquin College, later refined for my portfolio.
 
 ## Features
